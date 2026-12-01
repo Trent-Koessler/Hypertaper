@@ -127,8 +127,8 @@ total, monotonic dose and occupancy, and each regimen honouring the occupancy st
 advertises) so a transcription error cannot pass silently.
 
 The tapering engine lives in `services/weaningLogic.ts` and is covered by
-`services/weaningLogic.test.ts`. It is the clinically load-bearing part of the
-app — please add a test alongside any change to it.
+`services/weaningLogic.test.ts`. It is the clinically most important part of the
+app — please add a test alongside any change to it if you branch.
 
 > HyperTaper is a calculation aid, not medical advice. Every plan must be reviewed
 > against the product's licensed strengths and the patient's clinical picture
